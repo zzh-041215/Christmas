@@ -1,0 +1,5 @@
+install.packages("dplyr", repos = "https://mirrors.tuna.tsinghua.edu.cn/CRAN/")
+install.packages("tidyr", repos = "https://mirrors.tuna.tsinghua.edu.cn/CRAN/")
+install.packages("showtext", repos = "https://mirrors.tuna.tsinghua.edu.cn/CRAN/")
+install.packages("av", repos = "https://mirrors.tuna.tsinghua.edu.cn/CRAN/")
+install.packages("gifski", repos = "https://mirrors.tuna.tsinghua.edu.cn/CRAN/")
